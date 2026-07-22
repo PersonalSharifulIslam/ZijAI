@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://zij.ai/</loc><priority>1.0</priority></url>
+  <url><loc>https://zij.ai/about</loc><priority>0.8</priority></url>
+  <url><loc>https://zij.ai/mission</loc><priority>0.8</priority></url>
+  <url><loc>https://zij.ai/ethics</loc><priority>0.8</priority></url>
+  <url><loc>https://zij.ai/products</loc><priority>0.9</priority></url>
+  <url><loc>https://zij.ai/products/zij-ai</loc><priority>0.9</priority></url>
+  <url><loc>https://zij.ai/products/zij-voice</loc><priority>0.8</priority></url>
+  <url><loc>https://zij.ai/products/zij-guardian</loc><priority>0.8</priority></url>
+  <url><loc>https://zij.ai/products/zij-key</loc><priority>0.8</priority></url>
+  <url><loc>https://zij.ai/features</loc><priority>0.8</priority></url>
+  <url><loc>https://zij.ai/why-zij</loc><priority>0.8</priority></url>
+  <url><loc>https://zij.ai/technology</loc><priority>0.8</priority></url>
+  <url><loc>https://zij.ai/founder</loc><priority>0.8</priority></url>
+  <url><loc>https://zij.ai/contact</loc><priority>0.8</priority></url>
+  <url><loc>https://zij.ai/privacy</loc><priority>0.5</priority></url>
+  <url><loc>https://zij.ai/terms</loc><priority>0.5</priority></url>
+</urlset>
