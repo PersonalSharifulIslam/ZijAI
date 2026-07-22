@@ -39,7 +39,7 @@ export function Navbar() {
     >
       <div className="container mx-auto px-6 max-w-7xl flex items-center justify-between">
         <Link href="/" className="flex flex-col group">
-          <span className="text-2xl font-heading font-bold tracking-tight text-white group-hover:text-primary transition-colors">Zij.AI</span>
+          <span style={{ fontFamily: "'Playfair Display', serif", fontStyle: 'italic', fontWeight: 700 }} className="text-2xl tracking-tight text-white group-hover:text-primary transition-colors">Zij.AI</span>
           <span className="text-[10px] text-muted-foreground uppercase tracking-widest opacity-0 h-0 group-hover:opacity-100 group-hover:h-auto transition-all">Zij Platform Inc™</span>
         </Link>
 
