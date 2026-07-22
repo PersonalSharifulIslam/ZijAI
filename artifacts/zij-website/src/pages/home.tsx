@@ -146,26 +146,53 @@ export default function Home() {
           </div>
           
           <div className="glass-panel rounded-3xl overflow-hidden">
-            <div className="grid grid-cols-3 border-b border-white/10 bg-white/5">
-              <div className="p-6 font-bold text-white/50 text-sm uppercase tracking-wider">Feature</div>
-              <div className="p-6 font-bold text-white text-sm uppercase tracking-wider">Typical AI</div>
-              <div className="p-6 font-bold text-primary text-sm uppercase tracking-wider bg-primary/5">Zij Platform</div>
-            </div>
-            {[
-              ["Data Usage", "Mined & Sold", "100% Private, Never Sold"],
-              ["Optimization", "Engagement/Addiction", "Trust & Utility"],
-              ["Ethics Layer", "Reactionary PR", "Structural & Islamic Principles"],
-              ["Financial Tools", "Promotes Debt/Interest", "Strictly Interest-Free"],
-              ["Security", "Cloud Only", "Cloud + Hardware (Zij Key)"]
-            ].map((row, i) => (
-              <div key={i} className="grid grid-cols-3 border-b border-white/5 last:border-0 hover:bg-white/[0.02] transition-colors text-sm md:text-base">
-                <div className="p-6 text-white/70 font-medium">{row[0]}</div>
-                <div className="p-6 text-muted-foreground">{row[1]}</div>
-                <div className="p-6 text-white font-bold bg-primary/5 flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-primary hidden md:block" /> {row[2]}
+            {/* Mobile: stacked cards */}
+            <div className="md:hidden divide-y divide-white/5">
+              {[
+                ["Data Usage", "Mined & Sold", "100% Private, Never Sold"],
+                ["Optimization", "Engagement/Addiction", "Trust & Utility"],
+                ["Ethics Layer", "Reactionary PR", "Structural & Islamic Principles"],
+                ["Financial Tools", "Promotes Debt/Interest", "Strictly Interest-Free"],
+                ["Security", "Cloud Only", "Cloud + Hardware (Zij Key)"]
+              ].map((row, i) => (
+                <div key={i} className="p-5 space-y-3">
+                  <p className="text-xs font-bold uppercase tracking-wider text-white/40">{row[0]}</p>
+                  <div className="grid grid-cols-2 gap-3">
+                    <div className="rounded-xl bg-white/5 p-3">
+                      <p className="text-[10px] uppercase tracking-wider text-white/40 mb-1">Typical AI</p>
+                      <p className="text-sm text-muted-foreground">{row[1]}</p>
+                    </div>
+                    <div className="rounded-xl bg-primary/10 p-3">
+                      <p className="text-[10px] uppercase tracking-wider text-primary/70 mb-1">Zij Platform</p>
+                      <p className="text-sm text-white font-semibold">{row[2]}</p>
+                    </div>
+                  </div>
                 </div>
+              ))}
+            </div>
+            {/* Desktop: 3-col grid */}
+            <div className="hidden md:block">
+              <div className="grid grid-cols-3 border-b border-white/10 bg-white/5">
+                <div className="p-6 font-bold text-white/50 text-sm uppercase tracking-wider">Feature</div>
+                <div className="p-6 font-bold text-white text-sm uppercase tracking-wider">Typical AI</div>
+                <div className="p-6 font-bold text-primary text-sm uppercase tracking-wider bg-primary/5">Zij Platform</div>
               </div>
-            ))}
+              {[
+                ["Data Usage", "Mined & Sold", "100% Private, Never Sold"],
+                ["Optimization", "Engagement/Addiction", "Trust & Utility"],
+                ["Ethics Layer", "Reactionary PR", "Structural & Islamic Principles"],
+                ["Financial Tools", "Promotes Debt/Interest", "Strictly Interest-Free"],
+                ["Security", "Cloud Only", "Cloud + Hardware (Zij Key)"]
+              ].map((row, i) => (
+                <div key={i} className="grid grid-cols-3 border-b border-white/5 last:border-0 hover:bg-white/[0.02] transition-colors">
+                  <div className="p-6 text-white/70 font-medium text-sm">{row[0]}</div>
+                  <div className="p-6 text-muted-foreground text-sm">{row[1]}</div>
+                  <div className="p-6 text-white font-bold bg-primary/5 flex items-center gap-2 text-sm">
+                    <CheckCircle2 className="w-4 h-4 text-primary shrink-0" /> {row[2]}
+                  </div>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
