@@ -6,9 +6,18 @@ import { Check, X } from 'lucide-react';
 export default function WhyZij() {
   return (
     <>
-      <PageSEO 
-        title="Why Zij AI" 
-        description="Compare Zij AI against typical AI platforms. Universal ethics, enterprise-grade security, and transparent data ownership." 
+      <PageSEO
+        title="Why Zij AI"
+        description="Compare Zij AI against typical AI platforms — universal ethics, enterprise-grade security, transparent data ownership, and halal structural compliance. No data mining, no addiction loops."
+        canonicalUrl="https://zij.ai/why-zij"
+        pageType="why-zij"
+        keywords={[
+          'why ethical AI', 'Zij AI vs ChatGPT', 'ethical AI vs big tech',
+          'privacy AI comparison', 'data sovereignty AI', 'no data mining AI',
+          'AI data privacy comparison', 'halal AI vs mainstream AI',
+          'ethical AI benefits', 'why choose Zij AI', 'best ethical AI platform',
+          'Islamic AI vs Google AI', 'trust-first AI platform',
+        ]}
       />
 
       <section className="pt-32 pb-24 text-center">

@@ -39,8 +39,16 @@ export default function Products() {
   return (
     <>
       <PageSEO 
-        title="Products" 
-        description="The Zij Platform ecosystem. Discover Zij AI, Zij Voice, Zij Guardian, and Zij Key." 
+        title="Products"
+        description="The Zij Platform ethical AI ecosystem — Zij AI, Zij Voice, Zij Guardian, and Zij Key. Four products built on Islamic Golden Age principles of precision, knowledge, and integrity."
+        canonicalUrl="https://zij.ai/products"
+        pageType="products-index"
+        keywords={[
+          'Zij AI products', 'ethical AI products', 'Islamic AI platform',
+          'privacy AI tools', 'halal AI ecosystem', 'Zij Platform ecosystem',
+          'ethical AI suite', 'Zij AI Voice Guardian Key', 'Muslim AI products',
+          'ethical artificial intelligence products', 'halal technology products',
+        ]}
       />
 
       <section className="pt-32 pb-24 text-center">

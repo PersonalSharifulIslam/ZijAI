@@ -6,9 +6,17 @@ import { Mail, MapPin, Building2 } from 'lucide-react';
 export default function Contact() {
   return (
     <>
-      <PageSEO 
-        title="Contact Us" 
-        description="Get in touch with Zij Platform Inc™. Inquiries for enterprise, partnership, media, and support." 
+      <PageSEO
+        title="Contact Us"
+        description="Get in touch with Zij Platform Inc™ — enterprise, partnership, press, and support inquiries. Parent company: The Muslim Company."
+        canonicalUrl="https://zij.ai/contact"
+        pageType="contact"
+        keywords={[
+          'contact Zij Platform Inc', 'enterprise AI inquiry', 'ethical AI partnership',
+          'halal AI contact', 'Zij.AI enterprise sales', 'AI company contact',
+          'The Muslim Company contact', 'Shariful Islam contact', 'ethical AI support',
+          'contact@zij.ai', 'help@themuslim.company',
+        ]}
       />
 
       <section className="pt-32 pb-24">
@@ -44,6 +52,29 @@ export default function Contact() {
                     <h3 className="text-white font-bold mb-1">Enterprise Sales</h3>
                     <p className="text-muted-foreground mb-2">For custom deployment and licensing.</p>
                     <a href="mailto:enterprise@zij.ai" className="text-accent hover:underline">enterprise@zij.ai</a>
+                  </div>
+                </div>
+
+                {/* Parent Company */}
+                <div className="flex items-start gap-4">
+                  <div className="w-12 h-12 rounded-xl bg-white/5 flex items-center justify-center shrink-0">
+                    <svg className="w-5 h-5 text-primary/70" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" /></svg>
+                  </div>
+                  <div>
+                    <h3 className="text-white font-bold mb-1">Parent Company</h3>
+                    <p className="text-muted-foreground mb-2">
+                      Zij Platform is a division of{' '}
+                      <a
+                        href="https://www.themuslim.company/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-primary hover:underline"
+                      >
+                        The Muslim Company
+                      </a>
+                      . For broad organisational inquiries:
+                    </p>
+                    <a href="mailto:help@themuslim.company" className="text-primary/80 hover:text-primary hover:underline transition-colors">help@themuslim.company</a>
                   </div>
                 </div>
               </div>

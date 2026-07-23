@@ -20,9 +20,17 @@ const FEATURES = [
 export default function Features() {
   return (
     <>
-      <PageSEO 
-        title="Unique Features" 
-        description="The 11 unique technological differentiators that set Zij Platform Inc™ apart." 
+      <PageSEO
+        title="Unique Features"
+        description="The 11 unique technological differentiators that set Zij Platform Inc™ apart — ethical AI, Islamic knowledge base, interest-free finance tools, family safety, multilingual support, and more."
+        canonicalUrl="https://zij.ai/features"
+        pageType="features"
+        keywords={[
+          'Zij AI features', 'ethical AI features', 'halal AI features',
+          'interest-free AI finance', 'family safe AI', 'enterprise ethical AI',
+          'Islamic knowledge AI', 'multilingual AI Arabic', 'privacy AI features',
+          'AI parental controls', 'secure AI platform features', 'ethical AI capabilities',
+        ]}
       />
 
       <section className="pt-32 pb-24 border-b border-white/5 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] bg-opacity-20">

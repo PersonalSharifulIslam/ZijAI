@@ -54,9 +54,17 @@ const STANDARDS = [
 export default function Technology() {
   return (
     <>
-      <PageSEO 
-        title="Technology & Standards" 
-        description="The technical standards and architecture behind Zij Platform Inc™." 
+      <PageSEO
+        title="Technology & Standards"
+        description="The technical standards and architecture behind Zij Platform Inc™ — privacy-first infrastructure, structured data, SEO, and ethical engineering standards."
+        canonicalUrl="https://zij.ai/technology"
+        pageType="technology"
+        keywords={[
+          'ethical AI technology', 'privacy-first AI infrastructure', 'secure AI architecture',
+          'AI structured data', 'ethical AI engineering', 'data privacy technology',
+          'halal tech infrastructure', 'Schema.org AI', 'AI SEO optimization',
+          'Islamic tech standards', 'AI security architecture', 'ethical software standards',
+        ]}
       />
 
       <section className="pt-32 pb-24 text-center border-b border-white/5">

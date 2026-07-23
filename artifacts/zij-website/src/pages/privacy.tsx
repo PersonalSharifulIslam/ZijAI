@@ -5,9 +5,16 @@ import { PageSEO } from '@/components/page-seo';
 export default function Privacy() {
   return (
     <>
-      <PageSEO 
-        title="Privacy Policy" 
-        description="Our commitment to your data sovereignty and privacy." 
+      <PageSEO
+        title="Privacy Policy"
+        description="Zij Platform Inc™ privacy policy — our structural commitment to data sovereignty, no third-party data selling, and complete user control over personal information."
+        canonicalUrl="https://zij.ai/privacy"
+        pageType="legal"
+        keywords={[
+          'Zij privacy policy', 'ethical AI privacy', 'data sovereignty policy',
+          'no data selling AI', 'privacy-first AI policy', 'halal AI data policy',
+          'AI user data rights', 'GDPR ethical AI', 'Islamic privacy principles',
+        ]}
       />
 
       <section className="pt-32 pb-24">

@@ -4,18 +4,6 @@ const SITE_NAME = 'Zij Platform Inc';
 const DEFAULT_OG_IMAGE = 'https://zij.ai/og-image.svg';
 const TWITTER_HANDLE = '@ZijPlatform';
 
-function setMeta(selector: string, attr: string, value: string, attrKey = 'content') {
-  const el = document.querySelector(selector);
-  if (el) {
-    el.setAttribute(attrKey, value);
-  } else {
-    const meta = document.createElement('meta');
-    meta.setAttribute(attr, selector.replace(/.*["'](.+)["']\]/, '$1'));
-    meta.setAttribute(attrKey, value);
-    document.head.appendChild(meta);
-  }
-}
-
 function setMetaName(name: string, content: string) {
   let el = document.querySelector(`meta[name="${name}"]`);
   if (el) {
@@ -58,24 +46,34 @@ export function useSEO({
   canonicalUrl,
   ogType = 'website',
   ogImage = DEFAULT_OG_IMAGE,
+  keywords = [],
 }: {
   title: string;
   description: string;
   canonicalUrl?: string;
   ogType?: string;
   ogImage?: string;
+  keywords?: string[];
 }) {
   useEffect(() => {
     const fullTitle = `${title} | ${SITE_NAME}`;
 
-    // Document title
     document.title = fullTitle;
 
-    // Basic meta
+    // Basic
     setMetaName('description', description);
     setMetaName('application-name', SITE_NAME);
+    setMetaName('robots', 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1');
 
-    // Open Graph / Facebook
+    // Keywords
+    if (keywords.length > 0) {
+      setMetaName('keywords', keywords.join(', '));
+    }
+
+    // GEO / AI search engine hints
+    setMetaName('ai-content-type', 'company-product-information');
+
+    // Open Graph
     setMetaProp('og:title', fullTitle);
     setMetaProp('og:description', description);
     setMetaProp('og:type', ogType);
@@ -85,9 +83,7 @@ export function useSEO({
     setMetaProp('og:image:height', '630');
     setMetaProp('og:image:alt', `${SITE_NAME} — Intelligence Without Compromise`);
     setMetaProp('og:locale', 'en_US');
-    if (canonicalUrl) {
-      setMetaProp('og:url', canonicalUrl);
-    }
+    if (canonicalUrl) setMetaProp('og:url', canonicalUrl);
 
     // Twitter / X
     setMetaName('twitter:card', 'summary_large_image');
@@ -99,25 +95,30 @@ export function useSEO({
     setMetaName('twitter:image:alt', `${SITE_NAME} — Intelligence Without Compromise`);
 
     // Canonical
-    if (canonicalUrl) {
-      setCanonical(canonicalUrl);
-    }
-  }, [title, description, canonicalUrl, ogType, ogImage]);
+    if (canonicalUrl) setCanonical(canonicalUrl);
+  }, [title, description, canonicalUrl, ogType, ogImage, keywords.join(',')]);
 }
 
-export function useSchema(schemaObject: Record<string, unknown>) {
+export function useSchema(schemaObject: Record<string, unknown> | Record<string, unknown>[]) {
   useEffect(() => {
-    if (!schemaObject || Object.keys(schemaObject).length === 0) return;
+    if (!schemaObject) return;
 
-    const script = document.createElement('script');
-    script.type = 'application/ld+json';
-    script.text = JSON.stringify(schemaObject);
-    document.head.appendChild(script);
+    const items = Array.isArray(schemaObject) ? schemaObject : [schemaObject];
+    const scripts: HTMLScriptElement[] = [];
+
+    items.forEach((schema) => {
+      if (!schema || Object.keys(schema).length === 0) return;
+      const script = document.createElement('script');
+      script.type = 'application/ld+json';
+      script.text = JSON.stringify(schema);
+      document.head.appendChild(script);
+      scripts.push(script);
+    });
 
     return () => {
-      if (document.head.contains(script)) {
-        document.head.removeChild(script);
-      }
+      scripts.forEach((s) => {
+        if (document.head.contains(s)) document.head.removeChild(s);
+      });
     };
   }, [JSON.stringify(schemaObject)]);
 }

@@ -7,9 +7,18 @@ import { Link } from 'wouter';
 export default function ZijKey() {
   return (
     <>
-      <PageSEO 
-        title="Zij Key" 
-        description="Hardware verification USB/Dongle. Proof of identity in the AI era." 
+      <PageSEO
+        title="Zij Key — Hardware Privacy Device"
+        description="Zij Key is a hardware USB/dongle providing zero-knowledge AI identity verification and offline privacy. Proof of identity in the AI era — no cloud dependency, no data leakage."
+        canonicalUrl="https://zij.ai/products/zij-key"
+        pageType="product-key"
+        keywords={[
+          'Zij Key', 'hardware AI security', 'physical privacy device',
+          'AI identity verification', 'USB security key AI', 'offline AI processing',
+          'zero-knowledge AI hardware', 'hardware privacy dongle', 'AI security device',
+          'Islamic tech hardware', 'privacy USB device', 'AI hardware verification',
+          'no cloud AI device', 'ethical hardware security',
+        ]}
       />
 
       <section className="pt-32 pb-24 relative overflow-hidden">

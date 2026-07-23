@@ -6,9 +6,18 @@ import { Shield, EyeOff, MapPin, Eraser } from 'lucide-react';
 export default function ZijGuardian() {
   return (
     <>
-      <PageSEO 
-        title="Zij Guardian" 
-        description="Device protection and anti-theft system." 
+      <PageSEO
+        title="Zij Guardian — Ethical Content Protection"
+        description="Zij Guardian is an AI-powered ethical content filtering, anti-theft, and device protection system — structurally blocking haram, harmful, and exploitative content for families and enterprises."
+        canonicalUrl="https://zij.ai/products/zij-guardian"
+        pageType="product-guardian"
+        keywords={[
+          'Zij Guardian', 'ethical content filter', 'halal content moderation',
+          'family safety AI', 'parental control AI', 'device protection AI',
+          'Islamic content filter', 'haram content blocker', 'Muslim parental control',
+          'AI content protection', 'anti-theft AI device', 'ethical AI security',
+          'child safe AI', 'family AI protection',
+        ]}
       />
 
       <section className="pt-32 pb-24 relative overflow-hidden">

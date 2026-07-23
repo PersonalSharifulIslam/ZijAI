@@ -7,10 +7,18 @@ import { PageSEO } from '@/components/page-seo';
 export default function Home() {
   return (
     <>
-      <PageSEO 
-        title="Ethical AI for the Global Future" 
-        description="Zij Platform Inc™ builds the future of technology on the foundation of trust, fairness, and responsible innovation." 
+      <PageSEO
+        title="Ethical AI for the Global Future"
+        description="Zij Platform Inc™ builds the future of technology on the foundation of trust, fairness, and responsible innovation. Named after the Zij — the astronomical tables of Islam's Golden Age."
         canonicalUrl="https://zij.ai/"
+        pageType="home"
+        keywords={[
+          'ethical AI platform', 'Islamic AI company', 'Zij Platform Inc', 'Zij.AI',
+          'trust-first AI', 'privacy AI', 'halal artificial intelligence',
+          'responsible AI company', 'ethical technology', 'AI without compromise',
+          'Islamic Golden Age AI', 'Shariful Islam', 'halal AI', 'ethical AI 2025',
+          'AI data privacy', 'no data selling AI', 'Muslim AI platform',
+        ]}
       />
 
       {/* Hero Section */}

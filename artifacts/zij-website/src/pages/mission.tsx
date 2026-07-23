@@ -6,9 +6,17 @@ import { Eye, BookOpen, Ban } from 'lucide-react';
 export default function Mission() {
   return (
     <>
-      <PageSEO 
-        title="Mission & Vision" 
-        description="The mission and vision of Zij Platform Inc™. What we build and what we refuse to build." 
+      <PageSEO
+        title="Mission & Vision"
+        description="The mission and vision of Zij Platform Inc™ — building AI on trust, fairness, and the knowledge tradition of the Islamic Golden Age. What we build and what we refuse to build."
+        canonicalUrl="https://zij.ai/mission"
+        pageType="mission"
+        keywords={[
+          'Zij Platform mission', 'ethical AI mission statement', 'responsible AI vision',
+          'Islamic technology mission', 'AI for humanity', 'trust fairness AI',
+          'halal AI mission', 'ethical innovation mission', 'AI without exploitation',
+          'Islamic values technology mission', 'ethical AI company mission',
+        ]}
       />
 
       <section className="pt-32 pb-24 relative overflow-hidden">

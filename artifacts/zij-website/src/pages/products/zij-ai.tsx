@@ -7,9 +7,18 @@ import { Link } from 'wouter';
 export default function ZijAI() {
   return (
     <>
-      <PageSEO 
-        title="Zij AI" 
-        description="Intelligent Conversational Assistant & Enterprise Intelligence Layer. The foundation of ethical AI." 
+      <PageSEO
+        title="Zij AI — Ethical Conversational AI"
+        description="Zij AI is an intelligent conversational assistant and enterprise intelligence layer. Structurally halal, privacy-first, interest-free financial tools — the foundation of ethical AI."
+        canonicalUrl="https://zij.ai/products/zij-ai"
+        pageType="product-ai"
+        keywords={[
+          'Zij AI assistant', 'ethical conversational AI', 'halal AI chatbot',
+          'Islamic AI assistant', 'enterprise ethical AI', 'privacy AI assistant',
+          'interest-free AI finance tools', 'Muslim AI chatbot', 'Zij AI chatbot',
+          'ethical ChatGPT alternative', 'halal AI platform', 'Islamic chatbot',
+          'enterprise AI ethical', 'AI without data selling', 'Zij AI features',
+        ]}
       />
 
       {/* Hero */}

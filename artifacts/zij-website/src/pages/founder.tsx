@@ -5,9 +5,17 @@ import { PageSEO } from '@/components/page-seo';
 export default function Founder() {
   return (
     <>
-      <PageSEO 
-        title="Founder - Shariful Islam" 
-        description="Shariful Islam, Founder & CEO of The Muslim Company and Zij Platform Inc™. A Bangladeshi Engineer, Ethical Visionary, and Entrepreneur." 
+      <PageSEO
+        title="Founder — Shariful Islam"
+        description="Shariful Islam is the Founder & CEO of The Muslim Company and Zij Platform Inc™. A Bangladeshi engineer, ethical visionary, and entrepreneur building AI on Islamic principles."
+        canonicalUrl="https://zij.ai/founder"
+        pageType="founder"
+        keywords={[
+          'Shariful Islam', 'Zij Platform founder', 'Muslim entrepreneur',
+          'Islamic AI founder', 'The Muslim Company CEO', 'ethical AI leader',
+          'Bangladeshi tech founder', 'Prophetic Model Business', 'halal AI entrepreneur',
+          'Islamic technology visionary', 'Muslim tech CEO', 'Shariful Islam CEO',
+        ]}
       />
 
       <section className="pt-32 pb-24 relative overflow-hidden">

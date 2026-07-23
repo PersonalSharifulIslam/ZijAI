@@ -7,9 +7,17 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/
 export default function Ethics() {
   return (
     <>
-      <PageSEO 
-        title="Ethics & Commitment" 
-        description="Our structural ethical commitments. Fairness, transparency, data privacy by design, and responsible innovation." 
+      <PageSEO
+        title="Ethics & Commitment"
+        description="Zij Platform's structural ethical commitments — fairness, transparency, data privacy by design, and responsible innovation grounded in Islamic ethical principles."
+        canonicalUrl="https://zij.ai/ethics"
+        pageType="ethics"
+        keywords={[
+          'AI ethics', 'Islamic AI ethics', 'ethical AI principles', 'halal AI framework',
+          'responsible AI ethics', 'no data exploitation AI', 'AI without manipulation',
+          'structural ethics AI', 'Islamic values AI', 'trust-based AI',
+          'data privacy AI ethics', 'ethical AI commitment', 'AI Shariah compliance',
+        ]}
       />
 
       <section className="pt-32 pb-24 border-b border-white/5 relative">

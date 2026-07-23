@@ -7,9 +7,17 @@ import { Link } from 'wouter';
 export default function ZijVoice() {
   return (
     <>
-      <PageSEO 
-        title="Zij Voice" 
-        description="Cross-device voice command control system with absolute safeguards." 
+      <PageSEO
+        title="Zij Voice — Ethical Voice AI"
+        description="Zij Voice is a cross-device ethical voice AI system with absolute safeguards — no eavesdropping, no data monetisation, halal content filters, privacy by design."
+        canonicalUrl="https://zij.ai/products/zij-voice"
+        pageType="product-voice"
+        keywords={[
+          'Zij Voice assistant', 'ethical voice AI', 'privacy voice assistant',
+          'halal voice AI', 'Islamic voice assistant', 'safe voice AI',
+          'family friendly voice AI', 'no eavesdropping voice AI', 'Muslim voice assistant',
+          'ethical Siri alternative', 'ethical Alexa alternative', 'halal voice assistant',
+        ]}
       />
 
       <section className="pt-32 pb-24 relative overflow-hidden">
