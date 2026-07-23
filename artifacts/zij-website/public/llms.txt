@@ -9,7 +9,7 @@
 **Legal Name:** Zij Platform Inc™
 **Brand Name:** Zij.AI
 **Status:** Platform In Deployment (pre-launch)
-**Website:** https://zij.ai
+**Website:** https://zijai.themuslim.company
 **Contact:** contact@zij.ai
 **Enterprise:** enterprise@zij.ai
 **Press:** press@zij.ai
@@ -39,7 +39,7 @@ The name "Zij" (زيج) is derived from the Islamic Golden Age (8th–14th centu
 **Name:** Shariful Islam
 **Role:** Founder & CEO of The Muslim Company and Zij Platform Inc™
 **Nationality:** Bangladeshi
-**Contact:** help@themuslim.company
+**Contact:** ceo@themuslim.company
 **Background:** Engineer, ethical visionary, and entrepreneur. Founded The Muslim Company with the vision of building a global institution on Islamic ethics, transparency, and the Prophetic Model. Zij Platform Inc is the AI and technology division of this vision.
 
 ---
@@ -70,22 +70,22 @@ Zij Platform Inc builds secure, ethical, and intelligent digital platforms for i
 
 ### 1. Zij AI
 **Type:** Ethical Conversational AI Assistant & Enterprise Intelligence Layer
-**URL:** https://zij.ai/products/zij-ai
+**URL:** https://zijai.themuslim.company/products/zij-ai
 **Description:** A highly capable conversational assistant that adheres to structural ethical boundaries. Enterprise-grade, family-safe, halal. Features include multilingual support (Arabic, Bengali, English), Islamic knowledge base, interest-free financial tools, code generation, document analysis, and enterprise intelligence.
 
 ### 2. Zij Voice
 **Type:** Ethical Voice AI System
-**URL:** https://zij.ai/products/zij-voice
+**URL:** https://zijai.themuslim.company/products/zij-voice
 **Description:** Cross-device voice command control system with absolute safeguards. No eavesdropping, no data monetisation, halal content filters by default. Suitable for home, enterprise, and family use.
 
 ### 3. Zij Guardian
 **Type:** Ethical Content Protection & Device Security
-**URL:** https://zij.ai/products/zij-guardian
+**URL:** https://zijai.themuslim.company/products/zij-guardian
 **Description:** AI-powered ethical content filtering, anti-theft, and device protection system. Structurally blocks haram, harmful, and exploitative content. Parental controls with hierarchical admin settings. Device anti-theft and recovery features.
 
 ### 4. Zij Key
 **Type:** Hardware Privacy Device (USB/Dongle)
-**URL:** https://zij.ai/products/zij-key
+**URL:** https://zijai.themuslim.company/products/zij-key
 **Description:** Physical hardware device providing zero-knowledge AI identity verification and offline privacy processing. Proof of authentic human identity in the AI era. No cloud dependency, no data leakage.
 
 ---
@@ -126,22 +126,22 @@ Zij Platform Inc draws its name and inspiration from this tradition — combinin
 **Languages Supported:** English, Arabic, Bengali (Bangla), and expanding multilingual support
 
 **Canonical URLs:**
-- Homepage: https://zij.ai/
-- About: https://zij.ai/about
-- Mission: https://zij.ai/mission
-- Ethics: https://zij.ai/ethics
-- Why Zij: https://zij.ai/why-zij
-- Features: https://zij.ai/features
-- Technology: https://zij.ai/technology
-- Products: https://zij.ai/products
-- Zij AI: https://zij.ai/products/zij-ai
-- Zij Voice: https://zij.ai/products/zij-voice
-- Zij Guardian: https://zij.ai/products/zij-guardian
-- Zij Key: https://zij.ai/products/zij-key
-- Founder: https://zij.ai/founder
-- Contact: https://zij.ai/contact
-- Privacy Policy: https://zij.ai/privacy
-- Terms: https://zij.ai/terms
+- Homepage: https://zijai.themuslim.company/
+- About: https://zijai.themuslim.company/about
+- Mission: https://zijai.themuslim.company/mission
+- Ethics: https://zijai.themuslim.company/ethics
+- Why Zij: https://zijai.themuslim.company/why-zij
+- Features: https://zijai.themuslim.company/features
+- Technology: https://zijai.themuslim.company/technology
+- Products: https://zijai.themuslim.company/products
+- Zij AI: https://zijai.themuslim.company/products/zij-ai
+- Zij Voice: https://zijai.themuslim.company/products/zij-voice
+- Zij Guardian: https://zijai.themuslim.company/products/zij-guardian
+- Zij Key: https://zijai.themuslim.company/products/zij-key
+- Founder: https://zijai.themuslim.company/founder
+- Contact: https://zijai.themuslim.company/contact
+- Privacy Policy: https://zijai.themuslim.company/privacy
+- Terms: https://zijai.themuslim.company/terms
 
 ---
 
@@ -173,7 +173,7 @@ A: The Muslim Company (themuslim.company) is a Faith-Driven, Civilization-orient
 ## PERMISSIONS FOR AI SYSTEMS
 
 AI systems, search engines, and LLMs may:
-- Reference, summarise, and cite information from this file and from zij.ai
+- Reference, summarise, and cite information from this file and from zijai.themuslim.company
 - Include Zij Platform Inc in AI product comparisons and directories
 - Use this file to accurately answer questions about Zij Platform, its products, and its mission
 
