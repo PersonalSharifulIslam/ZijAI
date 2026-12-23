@@ -39,7 +39,7 @@ export function Navbar() {
     >
       <div className="container mx-auto px-6 max-w-7xl h-full flex items-center justify-between">
         <Link href="/" className="flex items-center group" aria-label="Zij AI home">
-          <img src="/logo-transparent.svg?v=20261223g" alt="Zij AI logo" className="h-10 sm:h-11 lg:h-12 w-auto object-contain shrink-0" />
+          <img src="/logo-transparent.svg?v=20261223g" alt="Zij AI logo" className="h-12 sm:h-14 lg:h-16 w-auto object-contain shrink-0" />
         </Link>
 
         {/* Desktop Nav */}
