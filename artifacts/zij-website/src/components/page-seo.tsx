@@ -12,7 +12,8 @@ const ORG = {
   description:
     'A global technology and AI company building secure, ethical, and intelligent digital platforms. Named after the Zij — the astronomical tables of the Islamic Golden Age.',
   url: BASE_URL,
-  logo: `${BASE_URL}/logo.svg?v=20261223c`,
+  logo: `${BASE_URL}/logo.svg?v=20261223f`,
+  image: `${BASE_URL}/logo.svg?v=20261223f`,
   email: 'contact@zij.ai',
   foundingDate: '2024',
   sameAs: ['https://twitter.com/ZijPlatform', 'https://www.themuslim.company/'],
@@ -39,6 +40,7 @@ const WEBSITE = {
   url: BASE_URL,
   name: 'Zij Platform Inc',
   alternateName: 'Zij.AI',
+  image: `${BASE_URL}/logo.svg?v=20261223f`,
   inLanguage: 'en-US',
   publisher: { '@id': `${BASE_URL}/#organization` },
 };
