@@ -6,8 +6,8 @@ export default function Privacy() {
   return (
     <>
       <PageSEO
-        title="Privacy Policy"
-        description="Zij Platform Inc™ privacy policy — our structural commitment to data sovereignty, no third-party data selling, and complete user control over personal information."
+        title="Privacy Policy and Data Sovereignty"
+        description="Read how Zij Platform protects data sovereignty with minimised collection, strong encryption, no data selling and complete user control over personal data."
         canonicalUrl="https://zijai.themuslim.company/privacy"
         pageType="legal"
         keywords={[

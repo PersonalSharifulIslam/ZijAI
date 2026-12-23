@@ -7,8 +7,8 @@ export default function ZijGuardian() {
   return (
     <>
       <PageSEO
-        title="Zij Guardian — Ethical Content Protection"
-        description="Zij Guardian is an AI-powered ethical content filtering, anti-theft, and device protection system — structurally blocking haram, harmful, and exploitative content for families and enterprises."
+        title="Zij Guardian, Ethical Content Protection"
+        description="Zij Guardian filters harmful and exploitative content and protects devices with anti-theft lockdown, remote wipe and owner-only data safeguards."
         canonicalUrl="https://zijai.themuslim.company/products/zij-guardian"
         pageType="product-guardian"
         keywords={[

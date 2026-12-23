@@ -8,8 +8,8 @@ export default function Ethics() {
   return (
     <>
       <PageSEO
-        title="Ethics & Commitment"
-        description="Zij Platform's structural ethical commitments — fairness, transparency, data privacy by design, and responsible innovation grounded in Islamic ethical principles."
+        title="Ethics, Fairness and Commitment to Trust"
+        description="Ethics at Zij is architecture, not an afterthought, guiding fairness, transparency, privacy by design and responsible innovation in every product."
         canonicalUrl="https://zijai.themuslim.company/ethics"
         pageType="ethics"
         keywords={[

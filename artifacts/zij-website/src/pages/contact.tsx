@@ -7,8 +7,8 @@ export default function Contact() {
   return (
     <>
       <PageSEO
-        title="Contact Us"
-        description="Get in touch with Zij Platform Inc™ — enterprise, partnership, press, and support inquiries. Parent company: The Muslim Company."
+        title="Contact Zij Platform for Enterprise AI"
+        description="Contact Zij Platform for enterprise AI integration, partnerships, press and support, or reach The Muslim Company for broad organisational inquiries."
         canonicalUrl="https://zijai.themuslim.company/contact"
         pageType="contact"
         keywords={[

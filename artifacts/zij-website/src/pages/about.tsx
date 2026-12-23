@@ -7,8 +7,8 @@ export default function About() {
   return (
     <>
       <PageSEO
-        title="About Us"
-        description="The story of Zij Platform Inc™ — A global AI company and division of The Muslim Company, founded by Shariful Islam on the principles of Islam's Golden Age of knowledge."
+        title="About Zij Platform, AI Division"
+        description="Zij Platform is the technology and AI division of The Muslim Company, building digital infrastructure for human dignity, fairness and absolute trust."
         canonicalUrl="https://zijai.themuslim.company/about"
         pageType="about"
         keywords={[

@@ -21,8 +21,8 @@ export default function Features() {
   return (
     <>
       <PageSEO
-        title="Unique Features"
-        description="The 11 unique technological differentiators that set Zij Platform Inc™ apart — ethical AI, Islamic knowledge base, interest-free finance tools, family safety, multilingual support, and more."
+        title="Unique Features of Ethical AI Platform"
+        description="Discover 11 structural differentiators, from ethical transparency scores and offline-first privacy to family controls, data ownership and human escalation."
         canonicalUrl="https://zijai.themuslim.company/features"
         pageType="features"
         keywords={[

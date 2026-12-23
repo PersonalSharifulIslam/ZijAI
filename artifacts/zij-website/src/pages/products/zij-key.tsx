@@ -8,8 +8,8 @@ export default function ZijKey() {
   return (
     <>
       <PageSEO
-        title="Zij Key — Hardware Privacy Device"
-        description="Zij Key is a hardware USB/dongle providing zero-knowledge AI identity verification and offline privacy. Proof of identity in the AI era — no cloud dependency, no data leakage."
+        title="Zij Key, Hardware Privacy and Identity"
+        description="Zij Key is a hardware device for offline identity verification and privacy, giving proof of identity in the AI era without cloud dependency or leakage."
         canonicalUrl="https://zijai.themuslim.company/products/zij-key"
         pageType="product-key"
         keywords={[
