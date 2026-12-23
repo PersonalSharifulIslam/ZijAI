@@ -34,7 +34,7 @@ export function Navbar() {
   return (
     <header 
       className={`fixed top-0 left-0 right-0 z-50 h-14 sm:h-16 lg:h-[72px] transition-all duration-300 ${
-        isScrolled ? 'bg-[#0A0E1A]/95 backdrop-blur-lg border-b border-white/10 shadow-sm' : 'bg-[#0A0E1A] border-b border-white/5'
+        'bg-background'
       }`}
     >
       <div className="container mx-auto px-6 max-w-7xl h-full flex items-center justify-between">
@@ -90,7 +90,7 @@ export function Navbar() {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
-            className="absolute top-full left-0 right-0 bg-[#0A0E1A]/95 backdrop-blur-xl border-b border-white/10 p-6 lg:hidden"
+            className="absolute top-full left-0 right-0 bg-background border-b border-white/10 p-6 lg:hidden"
           >
             <div className="flex flex-col gap-4">
               {NAV_LINKS.map((link) => (
