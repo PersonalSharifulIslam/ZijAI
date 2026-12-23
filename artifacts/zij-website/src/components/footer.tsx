@@ -8,7 +8,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-16">
           <div className="lg:col-span-2">
             <Link href="/" className="inline-flex items-center gap-3 mb-4">
-              <img src="/logo.svg?v=20261223f" alt="Zij AI logo" className="h-16 sm:h-20 w-auto object-contain rounded-xl shrink-0" />
+              <img src="/logo-transparent.svg?v=20261223g" alt="Zij AI logo" className="h-16 sm:h-20 w-auto object-contain bg-white rounded-xl px-2 py-1 shrink-0" />
               <span className="text-3xl font-heading font-bold italic text-white">Zij.AI</span>
             </Link>
             <p className="text-muted-foreground mb-4 max-w-sm">
