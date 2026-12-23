@@ -71,34 +71,20 @@ export function Footer() {
         </div>
 
         {/* Bottom bar */}
-        <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 text-xs text-muted-foreground">
-          <div className="flex flex-col gap-1.5">
-            <span>©2026 Zij Platform™ All rights reserved.</span>
-            <span className="text-[11px] leading-relaxed">A Technology Division of</span>
-            <span>
-              <a
-                href="https://www.themuslim.company/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-semibold text-white/60 hover:text-primary transition-colors underline underline-offset-2"
-              >
-                The Muslim Company
-              </a>{' '}
-              — Prophetic Model Business Group
-            </span>
-          </div>
-          <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
-            <span>Founded by <strong className="text-white/60">Shariful Islam</strong></span>
-            <a href="mailto:contact@zij.ai" className="hover:text-white transition-colors">contact@zij.ai</a>
+        <div className="pt-8 border-t border-white/5 flex flex-col items-center text-center gap-1.5 text-xs text-muted-foreground">
+          <span>©2026 Zij Platform™ All rights reserved.</span>
+          <span className="text-[11px] leading-relaxed">A Technology Division of</span>
+          <span>
             <a
               href="https://www.themuslim.company/"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-white transition-colors"
+              className="font-semibold text-white/60 hover:text-primary transition-colors underline underline-offset-2"
             >
-              themuslim.company ↗
-            </a>
-          </div>
+              The Muslim Company
+            </a>{' '}
+            — Prophetic Model Business Group
+          </span>
         </div>
       </div>
     </footer>
