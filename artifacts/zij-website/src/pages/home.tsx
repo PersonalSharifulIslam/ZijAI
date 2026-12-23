@@ -25,7 +25,7 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative min-h-[90vh] flex items-center justify-center overflow-hidden pt-20">
         {/* Background Effects */}
-        <div className="absolute inset-0 z-0">
+        <div className="absolute inset-0 z-0 [mask-image:linear-gradient(to_bottom,transparent_0,transparent_72px,black_260px)]">
           <div className="absolute top-1/4 left-1/4 w-[50vw] h-[50vw] bg-primary/10 rounded-full blur-[120px] -translate-x-1/2 -translate-y-1/2" />
           <div className="absolute bottom-1/4 right-1/4 w-[40vw] h-[40vw] bg-accent/10 rounded-full blur-[100px] translate-x-1/2 translate-y-1/2" />
           <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20" />
