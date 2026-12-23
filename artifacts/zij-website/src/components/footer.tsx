@@ -72,9 +72,9 @@ export function Footer() {
         {/* Bottom bar */}
         <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 text-xs text-muted-foreground">
           <div className="flex flex-col gap-1.5">
-            <span>© {new Date().getFullYear()} Zij Platform Inc™. All rights reserved.</span>
+            <span>©2026 Zij Platform™ All rights reserved.</span>
+            <span className="text-[11px] leading-relaxed">A Technology Division of</span>
             <span>
-              A Division of{' '}
               <a
                 href="https://www.themuslim.company/"
                 target="_blank"
@@ -83,7 +83,7 @@ export function Footer() {
               >
                 The Muslim Company
               </a>{' '}
-              — A Prophetic Model Business Group.
+              — Prophetic Model Business Group
             </span>
           </div>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
