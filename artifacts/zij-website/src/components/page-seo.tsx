@@ -252,6 +252,7 @@ export type PageType = keyof typeof SCHEMAS;
 
 interface PageSEOProps {
   title: string;
+  exactTitle?: boolean;
   description: string;
   canonicalUrl?: string;
   ogImage?: string;
@@ -262,6 +263,7 @@ interface PageSEOProps {
 
 export function PageSEO({
   title,
+  exactTitle,
   description,
   canonicalUrl,
   ogImage,
@@ -269,7 +271,7 @@ export function PageSEO({
   pageType = 'default',
   schema,
 }: PageSEOProps) {
-  useSEO({ title, description, canonicalUrl, ogImage, keywords });
+  useSEO({ title, exactTitle, description, canonicalUrl, ogImage, keywords });
   useSchema(schema ?? (SCHEMAS[pageType] as Record<string, unknown>[]));
   return null;
 }

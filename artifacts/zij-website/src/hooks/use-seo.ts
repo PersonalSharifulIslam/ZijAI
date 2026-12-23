@@ -42,6 +42,7 @@ function setCanonical(href: string) {
 
 export function useSEO({
   title,
+  exactTitle = false,
   description,
   canonicalUrl,
   ogType = 'website',
@@ -49,6 +50,7 @@ export function useSEO({
   keywords = [],
 }: {
   title: string;
+  exactTitle?: boolean;
   description: string;
   canonicalUrl?: string;
   ogType?: string;
@@ -56,7 +58,7 @@ export function useSEO({
   keywords?: string[];
 }) {
   useEffect(() => {
-    const fullTitle = `${title} | ${SITE_NAME}`;
+    const fullTitle = exactTitle ? title : `${title} | ${SITE_NAME}`;
 
     document.title = fullTitle;
 
@@ -96,7 +98,7 @@ export function useSEO({
 
     // Canonical
     if (canonicalUrl) setCanonical(canonicalUrl);
-  }, [title, description, canonicalUrl, ogType, ogImage, keywords.join(',')]);
+  }, [title, exactTitle, description, canonicalUrl, ogType, ogImage, keywords.join(',')]);
 }
 
 export function useSchema(schemaObject: Record<string, unknown> | Record<string, unknown>[]) {
