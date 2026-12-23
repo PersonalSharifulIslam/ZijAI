@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 
 const SITE_NAME = 'Zij Platform Inc';
-const DEFAULT_OG_IMAGE = 'https://zij.ai/og-image.svg';
+const DEFAULT_OG_IMAGE = 'https://zijai.themuslim.company/og-image.svg?v=20261223c';
 const TWITTER_HANDLE = '@ZijPlatform';
 
 function setMetaName(name: string, content: string) {
