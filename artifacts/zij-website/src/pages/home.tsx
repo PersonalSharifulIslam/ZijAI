@@ -10,7 +10,7 @@ export default function Home() {
       <PageSEO
         title="Zij AI - Zij Platform"
         exactTitle
-        description="Zij Platform, the Technology Division of The Muslim Company, builds secure, ethical and intelligent, trust-first AI platforms for business and government."
+        description="Zij Platform, the Technology Division of The Muslim Company, builds secure, ethical and intelligent, trust-first AI platforms for individuals and enterprises."
         canonicalUrl="https://zijai.themuslim.company/"
         pageType="home"
         keywords={[
