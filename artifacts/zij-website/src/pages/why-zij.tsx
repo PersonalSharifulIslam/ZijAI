@@ -9,7 +9,7 @@ export default function WhyZij() {
       <PageSEO
         title="Why Zij AI"
         description="Compare Zij AI against typical AI platforms — universal ethics, enterprise-grade security, transparent data ownership, and halal structural compliance. No data mining, no addiction loops."
-        canonicalUrl="https://zij.ai/why-zij"
+        canonicalUrl="https://zijai.themuslim.company/why-zij"
         pageType="why-zij"
         keywords={[
           'why ethical AI', 'Zij AI vs ChatGPT', 'ethical AI vs big tech',

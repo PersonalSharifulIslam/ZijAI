@@ -57,7 +57,7 @@ export default function Technology() {
       <PageSEO
         title="Technology & Standards"
         description="The technical standards and architecture behind Zij Platform Inc™ — privacy-first infrastructure, structured data, SEO, and ethical engineering standards."
-        canonicalUrl="https://zij.ai/technology"
+        canonicalUrl="https://zijai.themuslim.company/technology"
         pageType="technology"
         keywords={[
           'ethical AI technology', 'privacy-first AI infrastructure', 'secure AI architecture',

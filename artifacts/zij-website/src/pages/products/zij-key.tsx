@@ -10,7 +10,7 @@ export default function ZijKey() {
       <PageSEO
         title="Zij Key — Hardware Privacy Device"
         description="Zij Key is a hardware USB/dongle providing zero-knowledge AI identity verification and offline privacy. Proof of identity in the AI era — no cloud dependency, no data leakage."
-        canonicalUrl="https://zij.ai/products/zij-key"
+        canonicalUrl="https://zijai.themuslim.company/products/zij-key"
         pageType="product-key"
         keywords={[
           'Zij Key', 'hardware AI security', 'physical privacy device',

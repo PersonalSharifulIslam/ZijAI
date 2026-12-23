@@ -10,7 +10,7 @@ export default function ZijVoice() {
       <PageSEO
         title="Zij Voice — Ethical Voice AI"
         description="Zij Voice is a cross-device ethical voice AI system with absolute safeguards — no eavesdropping, no data monetisation, halal content filters, privacy by design."
-        canonicalUrl="https://zij.ai/products/zij-voice"
+        canonicalUrl="https://zijai.themuslim.company/products/zij-voice"
         pageType="product-voice"
         keywords={[
           'Zij Voice assistant', 'ethical voice AI', 'privacy voice assistant',

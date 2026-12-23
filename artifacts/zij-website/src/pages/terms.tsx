@@ -8,7 +8,7 @@ export default function Terms() {
       <PageSEO
         title="Terms of Service"
         description="Terms of Service for Zij Platform Inc™ products and services — ethical usage terms grounded in Islamic principles, fairness, and transparency."
-        canonicalUrl="https://zij.ai/terms"
+        canonicalUrl="https://zijai.themuslim.company/terms"
         pageType="legal"
         keywords={[
           'Zij Platform terms of service', 'ethical AI terms', 'halal AI usage terms',

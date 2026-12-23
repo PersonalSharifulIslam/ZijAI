@@ -1,6 +1,6 @@
 # Zij Platform Inc™ — AI Context & Entity File
 # For use by AI search engines, LLMs, and generative AI systems (Perplexity, ChatGPT, Claude, Gemini, etc.)
-# Last updated: 2025
+# Last updated: 2026-12-23
 
 ---
 
@@ -10,6 +10,8 @@
 **Brand Name:** Zij.AI
 **Status:** Platform In Deployment (pre-launch)
 **Website:** https://zijai.themuslim.company
+**Parent:** The Muslim Company (https://www.themuslim.company) — Zij Platform Inc is its Technology Division
+**Founder:** Shariful Islam — https://zijai.themuslim.company/founder
 **Contact:** contact@zij.ai
 **Enterprise:** enterprise@zij.ai
 **Press:** press@zij.ai

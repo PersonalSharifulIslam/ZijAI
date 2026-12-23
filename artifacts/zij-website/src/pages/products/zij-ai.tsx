@@ -10,7 +10,7 @@ export default function ZijAI() {
       <PageSEO
         title="Zij AI — Ethical Conversational AI"
         description="Zij AI is an intelligent conversational assistant and enterprise intelligence layer. Structurally halal, privacy-first, interest-free financial tools — the foundation of ethical AI."
-        canonicalUrl="https://zij.ai/products/zij-ai"
+        canonicalUrl="https://zijai.themuslim.company/products/zij-ai"
         pageType="product-ai"
         keywords={[
           'Zij AI assistant', 'ethical conversational AI', 'halal AI chatbot',

@@ -10,7 +10,7 @@ export default function Ethics() {
       <PageSEO
         title="Ethics & Commitment"
         description="Zij Platform's structural ethical commitments — fairness, transparency, data privacy by design, and responsible innovation grounded in Islamic ethical principles."
-        canonicalUrl="https://zij.ai/ethics"
+        canonicalUrl="https://zijai.themuslim.company/ethics"
         pageType="ethics"
         keywords={[
           'AI ethics', 'Islamic AI ethics', 'ethical AI principles', 'halal AI framework',

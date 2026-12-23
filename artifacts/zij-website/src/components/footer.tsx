@@ -22,7 +22,7 @@ export function Footer() {
               className="inline-flex items-center gap-2 text-xs text-muted-foreground hover:text-primary transition-colors mb-4 group"
             >
               <span className="w-5 h-5 rounded-full bg-white/10 group-hover:bg-primary/20 flex items-center justify-center text-[10px] font-bold transition-colors">M</span>
-              <span>A Division of <strong className="text-white/70 group-hover:text-primary transition-colors">The Muslim Company</strong></span>
+              <span>The Technology Division of <strong className="text-white/70 group-hover:text-primary transition-colors">The Muslim Company</strong></span>
               <svg className="w-3 h-3 opacity-50" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
             </a>
             <div className="block">

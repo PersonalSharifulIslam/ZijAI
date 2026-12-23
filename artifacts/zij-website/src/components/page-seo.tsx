@@ -1,6 +1,6 @@
 import { useSEO, useSchema } from '@/hooks/use-seo';
 
-const BASE_URL = 'https://zij.ai';
+const BASE_URL = 'https://zijai.themuslim.company';
 
 /* ── Shared entity stubs ─────────────────────────────────── */
 const ORG = {
@@ -12,7 +12,7 @@ const ORG = {
   description:
     'A global technology and AI company building secure, ethical, and intelligent digital platforms. Named after the Zij — the astronomical tables of the Islamic Golden Age.',
   url: BASE_URL,
-  logo: `${BASE_URL}/favicon.svg`,
+  logo: `${BASE_URL}/logo.svg?v=20261223c`,
   email: 'contact@zij.ai',
   foundingDate: '2024',
   sameAs: ['https://twitter.com/ZijPlatform', 'https://www.themuslim.company/'],
@@ -78,6 +78,8 @@ const SCHEMAS: Record<string, Record<string, unknown>[]> = {
         name: 'Shariful Islam',
         jobTitle: 'Founder & CEO',
         nationality: 'Bangladeshi',
+        image: 'https://www.themuslim.company/shariful-islam-ceo.png',
+        sameAs: ['https://www.wikidata.org/wiki/Q140819005','https://www.themuslim.company/founder','https://sharifulislam.engineer/'],
         description: 'Shariful Islam is a Bangladeshi entrepreneur, engineer, and ethical visionary. He is the Founder and CEO of The Muslim Company and Zij Platform Inc — building AI and technology on Islamic principles.',
         email: 'help@themuslim.company',
         worksFor: [

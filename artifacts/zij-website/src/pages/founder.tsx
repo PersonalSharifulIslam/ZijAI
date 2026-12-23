@@ -8,7 +8,7 @@ export default function Founder() {
       <PageSEO
         title="Founder — Shariful Islam"
         description="Shariful Islam is the Founder & CEO of The Muslim Company and Zij Platform Inc™. A Bangladeshi engineer, ethical visionary, and entrepreneur building AI on Islamic principles."
-        canonicalUrl="https://zij.ai/founder"
+        canonicalUrl="https://zijai.themuslim.company/founder"
         pageType="founder"
         keywords={[
           'Shariful Islam', 'Zij Platform founder', 'Muslim entrepreneur',

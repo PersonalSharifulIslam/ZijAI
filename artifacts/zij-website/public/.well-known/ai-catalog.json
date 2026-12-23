@@ -1,0 +1,43 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Zij Platform Inc",
+    "identifier": "zijai.themuslim.company"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:zijai.themuslim.company:company:home",
+      "displayName": "Zij Platform Inc",
+      "type": "text/html",
+      "url": "https://zijai.themuslim.company/",
+      "description": "Zij Platform Inc (Zij AI) is the Technology Division of The Muslim Company, building secure, ethical and intelligent digital platforms.",
+      "representativeQueries": [
+        "what is Zij Platform Inc",
+        "Zij AI ethical AI company",
+        "technology division of The Muslim Company"
+      ]
+    },
+    {
+      "identifier": "urn:air:zijai.themuslim.company:person:founder",
+      "displayName": "Shariful Islam, Founder",
+      "type": "text/html",
+      "url": "https://zijai.themuslim.company/founder",
+      "description": "Shariful Islam is the Founder of Zij Platform Inc and Founder, Chairman, Managing Director and CEO of The Muslim Company.",
+      "representativeQueries": [
+        "who founded Zij Platform",
+        "Shariful Islam Zij AI founder"
+      ]
+    },
+    {
+      "identifier": "urn:air:zijai.themuslim.company:docs:llms",
+      "displayName": "Zij Platform AI Guide",
+      "type": "text/plain",
+      "url": "https://zijai.themuslim.company/llms.txt",
+      "description": "Full AI context and entity file for Zij Platform Inc, its products, founder and parent company.",
+      "representativeQueries": [
+        "Zij Platform products",
+        "Zij AI company information"
+      ]
+    }
+  ]
+}

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://zij.ai/sitemap.xml
+Sitemap: https://zijai.themuslim.company/sitemap.xml

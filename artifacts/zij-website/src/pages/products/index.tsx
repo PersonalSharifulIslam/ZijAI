@@ -41,7 +41,7 @@ export default function Products() {
       <PageSEO 
         title="Products"
         description="The Zij Platform ethical AI ecosystem — Zij AI, Zij Voice, Zij Guardian, and Zij Key. Four products built on Islamic Golden Age principles of precision, knowledge, and integrity."
-        canonicalUrl="https://zij.ai/products"
+        canonicalUrl="https://zijai.themuslim.company/products"
         pageType="products-index"
         keywords={[
           'Zij AI products', 'ethical AI products', 'Islamic AI platform',

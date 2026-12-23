@@ -9,7 +9,7 @@ export default function Mission() {
       <PageSEO
         title="Mission & Vision"
         description="The mission and vision of Zij Platform Inc™ — building AI on trust, fairness, and the knowledge tradition of the Islamic Golden Age. What we build and what we refuse to build."
-        canonicalUrl="https://zij.ai/mission"
+        canonicalUrl="https://zijai.themuslim.company/mission"
         pageType="mission"
         keywords={[
           'Zij Platform mission', 'ethical AI mission statement', 'responsible AI vision',

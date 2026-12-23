@@ -10,7 +10,7 @@ export default function Home() {
       <PageSEO
         title="Ethical AI for the Global Future"
         description="Zij Platform Inc™ builds the future of technology on the foundation of trust, fairness, and responsible innovation. Named after the Zij — the astronomical tables of Islam's Golden Age."
-        canonicalUrl="https://zij.ai/"
+        canonicalUrl="https://zijai.themuslim.company/"
         pageType="home"
         keywords={[
           'ethical AI platform', 'Islamic AI company', 'Zij Platform Inc', 'Zij.AI',
