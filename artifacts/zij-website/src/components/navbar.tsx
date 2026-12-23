@@ -33,13 +33,13 @@ export function Navbar() {
 
   return (
     <header 
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? 'bg-white/95 backdrop-blur-lg border-b border-black/10 shadow-sm py-3' : 'bg-white border-b border-black/5 py-4'
+      className={`fixed top-0 left-0 right-0 z-50 h-14 sm:h-16 lg:h-[72px] transition-all duration-300 ${
+        isScrolled ? 'bg-white/95 backdrop-blur-lg border-b border-black/10 shadow-sm' : 'bg-white border-b border-black/5'
       }`}
     >
-      <div className="container mx-auto px-6 max-w-7xl flex items-center justify-between">
+      <div className="container mx-auto px-6 max-w-7xl h-full flex items-center justify-between">
         <Link href="/" className="flex items-center group" aria-label="Zij AI home">
-          <img src="/logo-transparent.svg?v=20261223g" alt="Zij AI logo" className="h-11 sm:h-12 lg:h-14 w-auto object-contain shrink-0" />
+          <img src="/logo-transparent.svg?v=20261223g" alt="Zij AI logo" className="h-10 sm:h-11 lg:h-12 w-auto object-contain shrink-0" />
         </Link>
 
         {/* Desktop Nav */}
@@ -75,7 +75,7 @@ export function Navbar() {
         </div>
 
         <button 
-          className="lg:hidden text-neutral-900"
+          className="lg:hidden text-neutral-900 flex h-10 w-10 items-center justify-center"
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           data-testid="button-mobile-menu"
         >
