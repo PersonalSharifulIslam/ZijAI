@@ -29,12 +29,13 @@ export default function Founder() {
             >
               <div className="aspect-[4/5] rounded-3xl overflow-hidden relative glass-panel p-2">
                 <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent z-10" />
-                <div className="w-full h-full bg-white/5 rounded-2xl flex items-center justify-center relative overflow-hidden group">
-                  <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-30 mix-blend-overlay z-0" />
-                  <div className="w-full h-full bg-gradient-to-br from-primary/20 to-accent/20 flex flex-col items-center justify-center p-8 text-center relative z-10">
-                    <span className="text-5xl font-heading font-bold text-white mb-2">SI</span>
-                    <div className="w-16 h-1 bg-primary rounded-full mt-4" />
-                  </div>
+                <div className="w-full h-full bg-white/5 rounded-2xl relative overflow-hidden group">
+                  <img
+                    src="https://www.themuslim.company/shariful-islam-ceo.png"
+                    alt="Shariful Islam, Founder and CEO of The Muslim Company and Zij Platform Inc"
+                    className="absolute inset-0 w-full h-full object-cover object-top"
+                    loading="eager"
+                  />
                 </div>
               </div>
             </motion.div>

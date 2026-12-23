@@ -38,9 +38,12 @@ export function Navbar() {
       }`}
     >
       <div className="container mx-auto px-6 max-w-7xl flex items-center justify-between">
-        <Link href="/" className="flex flex-col group">
+        <Link href="/" className="flex items-center gap-3 group">
+          <img src="/logo.svg?v=20261223c" alt="Zij AI logo" className="h-11 w-11 rounded-xl shrink-0" />
+          <span className="flex flex-col">
           <span style={{ fontFamily: "'Playfair Display', serif", fontStyle: 'italic', fontWeight: 700 }} className="text-2xl tracking-tight text-white group-hover:text-primary transition-colors">Zij.AI</span>
           <span className="text-[10px] text-muted-foreground uppercase tracking-widest opacity-0 h-0 group-hover:opacity-100 group-hover:h-auto transition-all">Zij Platform Inc™</span>
+          </span>
         </Link>
 
         {/* Desktop Nav */}
