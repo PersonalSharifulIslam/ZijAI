@@ -38,7 +38,7 @@ export function Navbar() {
     >
       <div className="container mx-auto px-6 max-w-7xl h-full flex items-center justify-between">
         <Link href="/" className="flex items-center group" aria-label="Zij AI home" onClick={(e) => { if (location === '/') { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); } else { setTimeout(() => window.scrollTo({ top: 0, behavior: 'smooth' }), 50); } }}>
-          <img src="/logo-white-transparent.svg?v=20261223h" alt="Zij AI logo" className="h-12 sm:h-14 lg:h-16 w-auto aspect-[1367/995] object-contain shrink-0" />
+          <img src="/logo-white-transparent.svg?v=20261223i" alt="Zij AI logo" className="h-12 sm:h-14 lg:h-16 w-auto aspect-[1400/1150] object-contain shrink-0" />
         </Link>
 
         {/* Desktop Nav */}
